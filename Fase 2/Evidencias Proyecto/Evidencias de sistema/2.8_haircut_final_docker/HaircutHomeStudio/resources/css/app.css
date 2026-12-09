@@ -81,6 +81,10 @@ button, input, select, textarea {
   padding: 0 clamp(16px, 4vw, 48px);
 }
 
+.container-fluid{
+  justify-content: right;
+}
+
 /* ---------- Header ---------- */
 
 header.site {
@@ -5910,4 +5914,33 @@ body.ai-page main > .container { max-width: 1180px; }
   .book-service-option { min-height: 78px; }
   .book-step-actions { align-items: stretch; }
   .book-step-next, .book-confirm { justify-content: center; }
+}
+
+/* WhatsApp btn Link style*/
+
+#btn_whatsapp_link {
+  position: fixed;
+  width: 50px;
+  height: 50px;
+  z-index: 9999 !important;
+  bottom: 25px;
+  right: 25px;
+  top: auto;
+}
+
+.ws-div {
+  width: 293px;
+  display:flex;
+  text-align:center;
+  align-items:center;
+}
+
+.ws-div p {
+color: #fff;
+background-color: var(--header);
+margin: 5px; 
+padding: 2px;
+border-radius: 10px;
+padding-left: 10px;
+padding-right: 17px;
 }
