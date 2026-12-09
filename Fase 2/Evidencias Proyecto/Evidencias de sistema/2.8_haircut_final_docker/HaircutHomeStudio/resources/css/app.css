@@ -5933,7 +5933,7 @@ body.ai-page main > .container { max-width: 1180px; }
 
 /* WhatsApp btn Link style*/
 
-#btn_whatsapp_link {
+#btn_whatsapp_link, #div_whatsapp_link {
   position: fixed;
   width: 50px;
   height: 50px;
@@ -5944,7 +5944,7 @@ body.ai-page main > .container { max-width: 1180px; }
 }
 
 .ws-div {
-  width: 293px;
+  width: 293px !important;
   display:flex;
   text-align:center;
   align-items:center;
@@ -5958,4 +5958,12 @@ padding: 2px;
 border-radius: 10px;
 padding-left: 10px;
 padding-right: 17px;
+clip-path: inset(0 0 0 100%);
+transition: clip-path 0.6s ease;
+}
+
+/* Animaciónes hoover whatsapp */
+
+#btn_whatsapp_link:hover ~ p {
+  clip-path: inset(0 0 0 0);
 }
